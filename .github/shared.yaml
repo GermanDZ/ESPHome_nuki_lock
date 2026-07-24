@@ -17,6 +17,8 @@ wifi:
 api:
   custom_services: true
   homeassistant_services: true
+  encryption:
+    key: "rlEHYCEHzXqLQhBOZH8FZOJcYQPTZ2FaBnfjLLcQGiQ="
 
 logger:
   level: DEBUG
